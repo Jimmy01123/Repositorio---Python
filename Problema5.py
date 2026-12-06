@@ -57,7 +57,7 @@ horas_equipo = [
     ["Juan", 7, 8, 7, 8, 6],
     ["Maria", 8, 9, 8, 8.5, 8]
 ]
-    # Lamamos la matriz 
+    # Llamamos la matriz 
 resultados = procesar_horas_semanales (horas_equipo)
 
     # Sexto: Imprimoos el resultado final. 
