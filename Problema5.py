@@ -2,7 +2,7 @@
 # Nombre: Jimmy Brandon Benavides Barbosa
 # Grupo: 213022B - 2024
 # Programa: Ingeniería de sistemas 
-# Codigo funente: Autoría propia 
+# Código fuente: Autoría propia 
 
 """Enunciado: Una matriz registra las horas trabajadas por un equipo
 durante la semana con el siguiente formato:
@@ -31,7 +31,7 @@ trabajadas y la clasificación de su jornada."""
 
 
 def procesar_horas_semanales (matriz):
-    #Segundo usamos un ciclo para recorer fila por fila
+    # Segundo usamos un ciclo para recorrer fila por fila
     resumen = []
 
     for fila in matriz:
@@ -50,17 +50,17 @@ def procesar_horas_semanales (matriz):
         resumen.append ((nombre, total_horas, clasificacion))
 
     return resumen
-    # Quinto: Creramos la matris con 4 valores.
+    # Quinto: Creáremos la matriz con 4 valores.
 horas_equipo = [
     ["Jimmy", 8, 8, 8, 8, 8],
     ["Daniela", 10, 9, 8, 9, 8],
     ["Juan", 7, 8, 7, 8, 6],
-    ["Maria", 8, 9, 8, 8.5, 8]
+    ["María", 8, 9, 8, 8.5, 8]
 ]
     # Llamamos la matriz 
 resultados = procesar_horas_semanales (horas_equipo)
 
-    # Sexto: Imprimoos el resultado final. 
-print ("Reporte Semanl de Jornada Laboral")
+    # Sexto: Imprimimos el resultado final. 
+print ("Reporte Semanal de Jornada Laboral")
 for nombre, total_horas, clasificacion in resultados:
     print (f"{nombre}: {total_horas} horas - {clasificacion}")
