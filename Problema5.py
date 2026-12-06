@@ -29,8 +29,9 @@ trabajadas y la clasificación de su jornada."""
 # Cada fila de la matriz tiene el formato: 
 # [Nombre del recurso, Lunes, Martes, Miércoles, Jueves, Viernes]
 
-def procesar_horas_semanales (matriz):
 
+def procesar_horas_semanales (matriz):
+    #Segundo usamos un ciclo para recorer fila por fila
     resumen = []
 
     for fila in matriz:
@@ -38,27 +39,28 @@ def procesar_horas_semanales (matriz):
         nombre = fila [0]
 
         horas_semana = fila [1:]
-
+    # Tercero: Sumamos las horas trabajadas.    
         total_horas = sum (horas_semana)
-
+    # Cuarto: Colocamos el condicional para clasificar la jornada laboral.
         if total_horas > 40:
             clasificacion = "Sobretiempo"
         else:
             clasificacion = "Horario estándar"
-            
+    # Se guarda en una tupla.         
         resumen.append ((nombre, total_horas, clasificacion))
 
     return resumen
-
+    # Quinto: Creramos la matris con 4 valores.
 horas_equipo = [
     ["Jimmy", 8, 8, 8, 8, 8],
     ["Daniela", 10, 9, 8, 9, 8],
     ["Juan", 7, 8, 7, 8, 6],
     ["Maria", 8, 9, 8, 8.5, 8]
 ]
-
+    # Lamamos la matriz 
 resultados = procesar_horas_semanales (horas_equipo)
 
+    # Sexto: Imprimoos el resultado final. 
 print ("Reporte Semanl de Jornada Laboral")
 for nombre, total_horas, clasificacion in resultados:
     print (f"{nombre}: {total_horas} horas - {clasificacion}")
